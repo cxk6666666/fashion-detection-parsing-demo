@@ -1,0 +1,45 @@
+{
+  "dataset": "Fashion images 10",
+  "items": [
+    {
+      "id": "01_street_shorts",
+      "file": "01_street_shorts.jpg",
+      "title": "街拍短裤",
+      "source_category": "Shorts",
+      "source_file": "img_00000022.jpg",
+      "note": "城市街拍，含手提包，背景较复杂"
+    },
+    {
+      "id": "02_studio_sweater",
+      "file": "02_studio_sweater.jpg",
+      "title": "印花针织上衣",
+      "source_category": "Sweater",
+      "source_file": "img_00000003.jpg",
+      "note": "白底棚拍，近景上衣，大面积主体"
+    },
+    {
+      "id": "03_studio_romper",
+      "file": "03_studio_romper.jpg",
+      "title": "蕾丝连体短裤",
+      "source_category": "Romper",
+      "source_file": "img_00000024.jpg",
+      "note": "白底棚拍，无袖连体短裤"
+    },
+    {
+      "id": "04_studio_dress",
+      "file": "04_studio_dress.jpg",
+      "title": "格纹连衣裙",
+      "source_category": "Dress",
+      "source_file": "img_00000029.jpg",
+      "note": "白底棚拍，全身七分袖连衣裙"
+    },
+    {
+      "id": "05_maxi_dress",
+      "file": "05_maxi_dress.jpg",
+      "title": "抹胸长裙",
+      "source_category": "Dress",
+      "source_file": "img_00000038.jpg",
+      "note": "白底棚拍，方形图，渐变抹胸长裙"
+    }
+  ]
+}
