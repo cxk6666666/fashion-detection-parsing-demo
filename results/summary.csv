@@ -1,0 +1,6 @@
+﻿id,file,detected_objects,person_count,handbag_count,max_person_score,person_ratio,detection_seconds,segmentation_seconds
+01_street_shorts,01_street_shorts.jpg,person:1.00; handbag:0.88; suitcase:0.55,1,1,0.9973,0.1572,2.0957,2.0992
+02_studio_sweater,02_studio_sweater.jpg,person:1.00; tie:0.65,1,0,0.9972,0.4399,2.1474,1.9844
+03_studio_romper,03_studio_romper.jpg,person:1.00; tie:0.84,1,0,0.9991,0.4563,2.1604,2.0063
+04_studio_dress,04_studio_dress.jpg,person:1.00,1,0,0.9992,0.1773,1.8955,1.6493
+05_maxi_dress,05_maxi_dress.jpg,person:1.00,1,0,0.9993,0.1767,1.6282,1.4086

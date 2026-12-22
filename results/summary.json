@@ -1,0 +1,315 @@
+{
+  "project": "Project19_AI_时尚服装检测解析",
+  "generated_at": "2026-12-22T16:23:54+08:00",
+  "input": "D:\\workspace\\Project19_AI_时尚服装检测解析\\examples",
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "cpu_count": 8,
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "cuda_available": false
+  },
+  "models": {
+    "detector": {
+      "name": "fasterrcnn_resnet50_fpn",
+      "weights": "FasterRCNN_ResNet50_FPN_Weights.COCO_V1",
+      "url": "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth"
+    },
+    "segmenter": {
+      "name": "deeplabv3_resnet50",
+      "weights": "DeepLabV3_ResNet50_Weights.COCO_WITH_VOC_LABELS_V1",
+      "url": "https://download.pytorch.org/models/deeplabv3_resnet50_coco-cd0a2569.pth"
+    }
+  },
+  "config": {
+    "score_threshold": 0.5,
+    "max_side": 1600,
+    "device": "cpu",
+    "fashion_labels": [
+      "person",
+      "backpack",
+      "umbrella",
+      "handbag",
+      "tie",
+      "suitcase",
+      "bottle"
+    ]
+  },
+  "model_load_seconds": {
+    "detector": 0.6379,
+    "segmenter": 0.6474,
+    "total": 1.2853
+  },
+  "images": [
+    {
+      "id": "01_street_shorts",
+      "file": "01_street_shorts.jpg",
+      "width": 1067,
+      "height": 1600,
+      "detection_seconds": 2.0957,
+      "segmentation_seconds": 2.0992,
+      "detections": [
+        {
+          "label": "person",
+          "label_cn": "人物",
+          "score": 0.9972561001777649,
+          "box": [
+            460.1820983886719,
+            149.24847412109375,
+            812.154052734375,
+            1582.1651611328125
+          ]
+        },
+        {
+          "label": "handbag",
+          "label_cn": "手提包",
+          "score": 0.8831195831298828,
+          "box": [
+            399.1621398925781,
+            906.1058349609375,
+            539.9056396484375,
+            1190.85986328125
+          ]
+        },
+        {
+          "label": "suitcase",
+          "label_cn": "行李箱",
+          "score": 0.5480597615242004,
+          "box": [
+            398.8013610839844,
+            922.7198486328125,
+            535.606201171875,
+            1189.1705322265625
+          ]
+        }
+      ],
+      "segmentation_classes": [
+        {
+          "class_id": 0,
+          "label": "__background__",
+          "label_cn": "__background__",
+          "ratio": 0.8428338800374883
+        },
+        {
+          "class_id": 15,
+          "label": "person",
+          "label_cn": "人物",
+          "ratio": 0.1571661199625117
+        }
+      ],
+      "person_ratio": 0.157166,
+      "outputs": {
+        "detection": "01_street_shorts_detection.png",
+        "segmentation": "01_street_shorts_segmentation.png",
+        "combined": "01_street_shorts_combined.png",
+        "panel": "01_street_shorts_panel.png"
+      }
+    },
+    {
+      "id": "02_studio_sweater",
+      "file": "02_studio_sweater.jpg",
+      "width": 1200,
+      "height": 1600,
+      "detection_seconds": 2.1474,
+      "segmentation_seconds": 1.9844,
+      "detections": [
+        {
+          "label": "person",
+          "label_cn": "人物",
+          "score": 0.9971684813499451,
+          "box": [
+            220.11758422851562,
+            26.635421752929688,
+            922.1683959960938,
+            1575.032958984375
+          ]
+        },
+        {
+          "label": "tie",
+          "label_cn": "领带",
+          "score": 0.6464447379112244,
+          "box": [
+            383.0836181640625,
+            458.0716247558594,
+            798.4960327148438,
+            1272.969482421875
+          ]
+        }
+      ],
+      "segmentation_classes": [
+        {
+          "class_id": 0,
+          "label": "__background__",
+          "label_cn": "__background__",
+          "ratio": 0.5601390625
+        },
+        {
+          "class_id": 15,
+          "label": "person",
+          "label_cn": "人物",
+          "ratio": 0.4398609375
+        }
+      ],
+      "person_ratio": 0.439861,
+      "outputs": {
+        "detection": "02_studio_sweater_detection.png",
+        "segmentation": "02_studio_sweater_segmentation.png",
+        "combined": "02_studio_sweater_combined.png",
+        "panel": "02_studio_sweater_panel.png"
+      }
+    },
+    {
+      "id": "03_studio_romper",
+      "file": "03_studio_romper.jpg",
+      "width": 1066,
+      "height": 1600,
+      "detection_seconds": 2.1604,
+      "segmentation_seconds": 2.0063,
+      "detections": [
+        {
+          "label": "person",
+          "label_cn": "人物",
+          "score": 0.9990800619125366,
+          "box": [
+            194.65869140625,
+            46.66666793823242,
+            1011.1480712890625,
+            1567.5419921875
+          ]
+        },
+        {
+          "label": "tie",
+          "label_cn": "领带",
+          "score": 0.8364639282226562,
+          "box": [
+            293.4552917480469,
+            505.7017822265625,
+            677.52587890625,
+            1273.5936279296875
+          ]
+        }
+      ],
+      "segmentation_classes": [
+        {
+          "class_id": 0,
+          "label": "__background__",
+          "label_cn": "__background__",
+          "ratio": 0.5436626407129456
+        },
+        {
+          "class_id": 15,
+          "label": "person",
+          "label_cn": "人物",
+          "ratio": 0.45633735928705443
+        }
+      ],
+      "person_ratio": 0.456337,
+      "outputs": {
+        "detection": "03_studio_romper_detection.png",
+        "segmentation": "03_studio_romper_segmentation.png",
+        "combined": "03_studio_romper_combined.png",
+        "panel": "03_studio_romper_panel.png"
+      }
+    },
+    {
+      "id": "04_studio_dress",
+      "file": "04_studio_dress.jpg",
+      "width": 1371,
+      "height": 1600,
+      "detection_seconds": 1.8955,
+      "segmentation_seconds": 1.6493,
+      "detections": [
+        {
+          "label": "person",
+          "label_cn": "人物",
+          "score": 0.9991679191589355,
+          "box": [
+            460.52911376953125,
+            11.622298240661621,
+            902.4391479492188,
+            1585.362060546875
+          ]
+        }
+      ],
+      "segmentation_classes": [
+        {
+          "class_id": 0,
+          "label": "__background__",
+          "label_cn": "__background__",
+          "ratio": 0.8226791575492342
+        },
+        {
+          "class_id": 15,
+          "label": "person",
+          "label_cn": "人物",
+          "ratio": 0.17732084245076588
+        }
+      ],
+      "person_ratio": 0.177321,
+      "outputs": {
+        "detection": "04_studio_dress_detection.png",
+        "segmentation": "04_studio_dress_segmentation.png",
+        "combined": "04_studio_dress_combined.png",
+        "panel": "04_studio_dress_panel.png"
+      }
+    },
+    {
+      "id": "05_maxi_dress",
+      "file": "05_maxi_dress.jpg",
+      "width": 1600,
+      "height": 1600,
+      "detection_seconds": 1.6282,
+      "segmentation_seconds": 1.4086,
+      "detections": [
+        {
+          "label": "person",
+          "label_cn": "人物",
+          "score": 0.9993036985397339,
+          "box": [
+            614.3956298828125,
+            54.28387451171875,
+            999.9658203125,
+            1570.40771484375
+          ]
+        }
+      ],
+      "segmentation_classes": [
+        {
+          "class_id": 0,
+          "label": "__background__",
+          "label_cn": "__background__",
+          "ratio": 0.823281640625
+        },
+        {
+          "class_id": 15,
+          "label": "person",
+          "label_cn": "人物",
+          "ratio": 0.176718359375
+        }
+      ],
+      "person_ratio": 0.176718,
+      "outputs": {
+        "detection": "05_maxi_dress_detection.png",
+        "segmentation": "05_maxi_dress_segmentation.png",
+        "combined": "05_maxi_dress_combined.png",
+        "panel": "05_maxi_dress_panel.png"
+      }
+    }
+  ],
+  "totals": {
+    "images": 5,
+    "detections": 9,
+    "label_counts": {
+      "person": 5,
+      "handbag": 1,
+      "suitcase": 1,
+      "tie": 2
+    },
+    "images_with_person": 5,
+    "mean_person_ratio": 0.281481,
+    "mean_detection_seconds": 1.9854,
+    "mean_segmentation_seconds": 1.8296
+  }
+}
